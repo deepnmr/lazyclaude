@@ -1,0 +1,14 @@
+{
+	"name": "sisyphuslabs",
+	"owner": {
+		"name": "Sisyphus Labs"
+	},
+	"plugins": [
+		{
+			"name": "omo",
+			"source": "./plugins/omo",
+			"description": "OmO agent harness for Claude Code: project memory, planning, execution, and verified completion.",
+			"category": "Developer Tools"
+		}
+	]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "lazyclaude-ai",
+  "version": "0.1.0",
+  "description": "Claude Code install alias for the LazyClaude plugin marketplace. Run `npx lazyclaude-ai install` to set up the OmO agent harness in Claude Code.",
+  "type": "module",
+  "bin": {
+    "lazyclaude-ai": "bin/lazyclaude-ai.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "pack:dry-run": "npm pack --dry-run"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-code-plugin",
+    "ai-agents",
+    "orchestration"
+  ],
+  "author": "Yeongyu Kim",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepnmr/lazyclaude.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deepnmr/lazyclaude/issues"
+  },
+  "homepage": "https://github.com/deepnmr/lazyclaude"
+}

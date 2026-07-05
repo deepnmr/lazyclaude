@@ -1,0 +1,20 @@
+{
+	"name": "omo",
+	"version": "0.1.0",
+	"description": "One Claude Code plugin namespace for the OmO agent harness: skills, commands, and agent roles for project memory, planning, execution, and verified completion.",
+	"author": {
+		"name": "Yeongyu Kim",
+		"email": "yeongyu@users.noreply.github.com",
+		"url": "https://github.com/code-yeongyu"
+	},
+	"homepage": "https://github.com/deepnmr/lazyclaude",
+	"repository": "https://github.com/deepnmr/lazyclaude",
+	"license": "MIT",
+	"keywords": [
+		"claude-code",
+		"claude-code-plugin",
+		"omo",
+		"skills",
+		"agents"
+	]
+}
