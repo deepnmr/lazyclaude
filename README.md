@@ -101,6 +101,10 @@ durable Boulder progress and stops only when the plan is complete.
 Use `/omo:ulw-loop` when the task should keep moving until the result is
 verified by evidence instead of a hopeful status update.
 
+Use `/omo:ultrawork` (or just say "ultrawork" / "ulw") for one task that must
+land at maximum precision: tier triage, binding success criteria, a durable
+notepad, and a RED-GREEN-plus-real-surface evidence loop.
+
 ### 3. Skills cover specialized work
 
 The command layer stays simple. The skill layer adds specialist judgment for the
@@ -112,7 +116,8 @@ actual work:
 | `ulw-plan` | Decision-complete planning before code changes |
 | `start-work` | Durable plan execution with Boulder progress |
 | `ulw-loop` | Verified completion for open-ended tasks |
-| `ulw-research` | Saturation research with claim-ledger verification |
+| `ultrawork` | Maximum-precision, evidence-driven execution of one task |
+| `ulw-research` | Saturation research with claim-graph verification |
 | `review-work` | Multi-angle post-implementation review |
 | `remove-ai-slops` | Behavior-preserving cleanup of AI-looking code |
 | `refactor` | Disciplined, behavior-preserving restructuring |
@@ -167,7 +172,7 @@ the upstream OmO project by Yeongyu Kim.
 | 🤖 **Discipline Agents** | Explorer, Librarian, Oracle, Momus, Metis, and a completion gate. A full AI dev team |
 | 🔀 **Parallel Execution** | Multiple background Task subagents working simultaneously on subtasks |
 | 🎯 **Native Integration** | Pure Claude Code plugin: skills, commands, agents. No extra runtime, no config rewrite |
-| 🛠️ **Skills System** | 14 specialist skills for planning, execution, review, and QA |
+| 🛠️ **Skills System** | 15 specialist skills for planning, execution, review, and QA |
 | ✅ **Verified Completion** | Nothing is "done" until a gate reviewer confirms it against evidence |
 | 🔧 **Zero Config** | Sensible defaults, override when you want |
 
@@ -183,9 +188,9 @@ lazyclaude/
 ├── plugins/omo/
 │   ├── .claude-plugin/
 │   │   └── plugin.json      → the omo plugin manifest
-│   ├── commands/            → /omo:ulw-plan, /omo:start-work, /omo:ulw-loop, /omo:init-deep
+│   ├── commands/            → /omo:ulw-plan, /omo:start-work, /omo:ulw-loop, /omo:init-deep, /omo:ultrawork
 │   ├── agents/              → explorer, librarian, plan, oracle, momus, metis, gate reviewers
-│   └── skills/              → 14 specialist skills (SKILL.md + references)
+│   └── skills/              → 15 specialist skills (SKILL.md + references)
 ├── bin/lazyclaude-ai.js     → npx installer alias
 ├── test/                    → manifest, bin, and port-hygiene tests
 └── README.md
